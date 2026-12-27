@@ -1,4 +1,7 @@
-# Model-instailerV2
-Model instailerV2 for FloudsGRU
-~how to instail~
-instail from Releases
+# Model-installer V2
+
+Model installer V2 for FloudsGRU
+
+# how to install:
+
+install from Release The official FloudsGRU AI Instailer
