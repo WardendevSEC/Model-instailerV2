@@ -4,4 +4,6 @@ Model installer V2 for FloudsGRU
 
 # how to install:
 
-install from Release The official FloudsGRU AI Instailer
+install from Release 
+
+The official FloudsGRU AI Instailer
